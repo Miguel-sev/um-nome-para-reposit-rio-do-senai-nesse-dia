@@ -1,0 +1,1 @@
+# um-nome-para-reposit-rio-do-senai-nesse-dia
